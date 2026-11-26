@@ -1,0 +1,15 @@
+﻿# Mediu virtual și cache
+venv/
+__pycache__/
+*.pyc
+
+# Credențiale Google Cloud - NU se urcă pe GitHub
+vast-nectar-*.json
+*.json
+
+# Date biometrice locale (amprente vocale) și fișiere generate
+voiceprints/
+live_spectrogram.gif
+*.backup
+VoxInsight_raport_*.pdf
+transcriere_*.txt
